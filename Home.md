@@ -1,1 +1,1 @@
-hi
+Silly you, you wanted [this](https://github.com/JeffWaltzer/yet-another-space-war/wiki/Stories)
